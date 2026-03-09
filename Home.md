@@ -38,6 +38,12 @@ Team communication and management tools include Discord, Google Calendar, and Tr
 [[NASA Robot Design Guide]](https://robotics.nasa.gov/nasa-rap-robotics-design-guide/)
 
 
+## Misc  
+
+Nice discussion of next year's controller:  
+
+https://community.firstinspires.org/control-system-update-first-tech-challenge-edition  
+
 ## Insert picture:  
 
 ![alt](url)
